@@ -181,6 +181,7 @@
     <Content Include="Site.Master" />
     <Content Include="TicketDetails.aspx" />
     <Content Include="UserDetails.aspx" />
+    <Content Include="UserTicket.aspx" />
     <Content Include="ViewSwitcher.ascx" />
     <Content Include="Web.config" />
     <Content Include="Bundle.config" />
@@ -255,6 +256,13 @@
     </Compile>
     <Compile Include="UserDetails.aspx.designer.cs">
       <DependentUpon>UserDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserTicket.aspx.cs">
+      <DependentUpon>UserTicket.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserTicket.aspx.designer.cs">
+      <DependentUpon>UserTicket.aspx</DependentUpon>
     </Compile>
     <Compile Include="ViewSwitcher.ascx.cs">
       <DependentUpon>ViewSwitcher.ascx</DependentUpon>
