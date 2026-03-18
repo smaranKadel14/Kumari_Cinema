@@ -176,6 +176,7 @@
     <Content Include="Scripts\WebForms\WebForms.js" />
     <Content Include="Scripts\WebForms\WebParts.js" />
     <Content Include="Scripts\WebForms\WebUIValidation.js" />
+    <Content Include="ShowtimeDetails.aspx" />
     <Content Include="Site.Master" />
     <Content Include="UserDetails.aspx" />
     <Content Include="ViewSwitcher.ascx" />
@@ -211,6 +212,13 @@
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ShowtimeDetails.aspx.cs">
+      <DependentUpon>ShowtimeDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ShowtimeDetails.aspx.designer.cs">
+      <DependentUpon>ShowtimeDetails.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Site.Master.cs">
       <DependentUpon>Site.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
