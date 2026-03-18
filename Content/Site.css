@@ -1,21 +1,101 @@
-﻿/* Wrapping element */
-/* Set some basic padding to keep content from hitting the edges */
-.body-content {
-    margin-top: 15px;
-    padding-left: 15px;
-    padding-right: 15px;
+/* Custom CSS for Movie Booking Application */
+:root {
+    --primary: #384959;    /* Dark Blue-Grey */
+    --secondary: #6A89A7;  /* Medium Blue-Grey */
+    --accent: #88BDF2;     /* Bright Soft Blue */
+    --light-accent: #BDDDFC; /* Very Light Blue */
+    --bg-main: #F4F7F9;    /* Calm App Background */
 }
 
-/* Set widths on the form inputs since otherwise they're 100% wide */
-input,
-select,
-textarea {
-    max-width: 280px;
+body {
+    background-color: var(--bg-main);
+    color: var(--primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Responsive: Portrait tablets and up */
-@media screen and (min-width: 768px) {
-    .body-content {
-        padding: 0;
-    }
+/* Navbar */
+.navbar-custom {
+    background-color: var(--primary) !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.navbar-custom .navbar-brand {
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--light-accent) !important;
+}
+.navbar-custom .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.navbar-custom .nav-link:hover {
+    color: var(--accent) !important;
+}
+
+/* Buttons */
+.btn-custom {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+.btn-custom:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.btn-accent {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--primary);
+    font-weight: 600;
+}
+.btn-accent:hover {
+    background-color: var(--light-accent);
+    border-color: var(--light-accent);
+    color: var(--primary);
+}
+
+/* Dashboard Cards */
+.dash-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+    height: 100%;
+}
+.dash-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(56, 73, 89, 0.1);
+}
+.dash-card .card-header {
+    background-color: var(--light-accent);
+    color: var(--primary);
+    font-weight: bold;
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    padding: 1rem;
+}
+.dash-card .card-body {
+    padding: 2rem 1.5rem;
+}
+
+/* Standard Table GridView Styling (We will use this in future phases) */
+.table-custom {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.table-custom th {
+    background-color: var(--secondary) !important;
+    color: #ffffff !important;
+    font-weight: 500;
+    border: none;
+}
+.table-custom td {
+    vertical-align: middle;
+    color: var(--primary);
 }
